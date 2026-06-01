@@ -1,6 +1,6 @@
 /* Simple offline-first service worker for the study tracker.
    Bump CACHE when you change files so phones pick up the update. */
-const CACHE = "study-tracker-v2";
+const CACHE = "study-tracker-v3";
 const ASSETS = [
   "./",
   "./index.html",
